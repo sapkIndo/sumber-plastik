@@ -53,6 +53,8 @@ const nextConfig = {
     optimizeCss: true,
   },
   images: {
+    // Vercel image optimization quota ran out (402), so serve images straight from Cloudinary
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",

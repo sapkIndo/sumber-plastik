@@ -327,8 +327,8 @@ export default function HeroB() {
         </div>
       </div>
 
-      {/* ── Marquee strip ── */}
-      <div className="hero-strip pb-12 pt-8">
+      {/* ── Marquee strip — disembunyikan, hapus class "hidden" untuk menampilkan lagi ── */}
+      <div className="hero-strip hidden pb-12 pt-8">
         <div className="h-px w-full bg-slate-300 dark:bg-slate-700" />
         <div className="overflow-hidden py-3.5">
           <div className="flex animate-marquee items-center gap-6 whitespace-nowrap" aria-hidden="true">
